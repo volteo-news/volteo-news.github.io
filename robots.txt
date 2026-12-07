@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bassetboulahbal-dot.github.io/volteo/sitemap.xml
