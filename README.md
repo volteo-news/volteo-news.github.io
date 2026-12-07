@@ -2,4 +2,4 @@
 
 Game news, GTA 6, football and sports. Static site published with GitHub Pages.
 
-Live: https://bassetboulahbal-dot.github.io/volteo/
+Live: https://volteo-news.github.io/
